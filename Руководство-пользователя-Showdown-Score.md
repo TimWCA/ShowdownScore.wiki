@@ -39,4 +39,4 @@
 ***
 Это часть Showdown Score Wiki  
 © Вихрянов Т. Д., 2022  
-Условия копирования смотри на [странице Home](https://github.com/TimWCA/ShowdownScore/wiki/Home)
+Условия копирования см. на [странице Home](https://github.com/TimWCA/ShowdownScore/wiki/Home)
